@@ -1,0 +1,16 @@
+﻿# 数据不随仓库分发（CSMAR 版权限制）
+data/
+*.pkl
+*.sas7bdat
+*.xlsx
+!结果/*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 临时文件
+~$*
+.DS_Store
+Thumbs.db
